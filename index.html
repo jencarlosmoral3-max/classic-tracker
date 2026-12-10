@@ -664,7 +664,7 @@ function viewHoy(){
   /* hero */
   if(key){
     var P=PROGRAM[key];
-    var done=todaySess?doneCount(todaySess):0, plan=plannedCount(key,w);
+    var fin=!!(todaySess&&todaySess.fin), done=todaySess?doneCount(todaySess):0, plan=plannedCount(key,w);
     h+='<div class="hero '+P.tone+'"><div class="hero-top">'+
        '<div class="lbl">'+DOWNAMES[dow]+' · hoy'+(P.hora?' · '+P.hora:'')+(key!==keyPlan&&PROGRAM[keyPlan]?' · en lugar de '+PROGRAM[keyPlan].name:(key&&!keyPlan?' · recuperando sesión':''))+'</div>'+
        '<h2>'+P.name+'</h2><div class="sub">'+esc(P.sub)+'</div>'+
@@ -674,10 +674,10 @@ function viewHoy(){
          '<div><div class="k">RIR</div><div class="v">'+blk.rir+'</div></div>'+
          '<div><div class="k">Duración</div><div class="v num">~'+P.mins+"'"+'</div></div>'+
        '</div>'+
-       (done?'<div class="prog" style="margin-top:12px"><i style="width:'+Math.min(100,done/plan*100)+'%"></i></div><div class="tiny">'+done+' de '+plan+' series anotadas</div>':'')+
+       (done?'<div class="prog" style="margin-top:12px"><i style="width:'+Math.min(100,done/plan*100)+'%"></i></div><div class="tiny">'+(fin?'Sesión terminada · '+done+' de '+plan+' series':done+' de '+plan+' series anotadas')+'</div>':'')+
        '</div></div>'+
-       '<button class="btn" data-act="start" data-key="'+key+'">'+(done?'Continuar sesión':'Empezar '+P.name)+'</button>'+
-       (done?'':'<button class="btn ghost sm" style="width:100%;margin-top:8px" data-act="pick">Entrenar otra sesión</button>')+
+       '<button class="btn'+(fin?' ghost':'')+'" data-act="start" data-key="'+key+'">'+(fin?'Revisar sesión':done?'Continuar sesión':'Empezar '+P.name)+'</button>'+
+       (done&&!fin?'':'<button class="btn ghost sm" style="width:100%;margin-top:8px" data-act="pick">Entrenar otra sesión</button>')+
        '<div style="height:12px"></div>';
   } else {
     h+='<div class="hero rest"><div class="hero-top">'+
@@ -1091,7 +1091,7 @@ function renderSheet(){
     }
     h+='</div>';
   });
-  h+='<div style="height:14px"></div><button class="btn" data-act="close">Terminar sesión</button>';
+  h+='<div style="height:14px"></div><button class="btn" data-act="finish">Terminar sesión</button>';
   h+='</div></div>';
   box.innerHTML=h;
   if(A.open){
@@ -1157,6 +1157,7 @@ function saveSession(){
   if(!S.active) return;
   var A=S.active,id=A.id;
   var rec={id:id,day:A.key,date:A.date,entries:JSON.parse(JSON.stringify(A.entries))};
+  if(A.fin) rec.fin=true;
   var i=S.sessions.findIndex(function(x){return x.id===id;});
   if(i>=0) S.sessions[i]=rec; else S.sessions.unshift(rec);
   S.sessions.sort(function(a,b){return a.date<b.date?1:-1;});
@@ -1226,6 +1227,7 @@ document.addEventListener("click",function(ev){
     S.picking=false; openSession(t.getAttribute("data-key"), fd&&fd.value?fd.value:null); S.pickDate=null; return; }
   if(a==="pickcancel"){ S.picking=false; render(); return; }
   if(a==="close"){ S.active=null; stopTimer(); releaseWake(); renderSheet(); render(); if(window.swApplyPending) window.swApplyPending(); return; }
+  if(a==="finish"){ S.active.fin=true; saveSession(); S.active=null; stopTimer(); releaseWake(); renderSheet(); render(); if(window.swApplyPending) window.swApplyPending(); return; }
   if(a==="toggle"){
     var id=t.getAttribute("data-ex");
     S.active.open=(S.active.open===id?null:id);
@@ -1298,7 +1300,7 @@ function pickerView(actual,dow){
 function openSession(key,fecha){
   var d=fecha||S.pickDate||todayISO(), id=d+"_"+key;
   var ex=S.sessions.filter(function(s){return s.id===id;})[0];
-  S.active={key:key,date:d,id:id,entries:ex?JSON.parse(JSON.stringify(ex.entries||{})):{},open:PROGRAM[key].ex[0].id};
+  S.active={key:key,date:d,id:id,entries:ex?JSON.parse(JSON.stringify(ex.entries||{})):{},fin:!!(ex&&ex.fin),open:PROGRAM[key].ex[0].id};
   requestWake(); renderSheet();
 }
 function requestWake(){

@@ -352,7 +352,7 @@ tr.now td{background:var(--accent-soft);}
 
 /* ============ PROGRAMA ============ */
 var PROGRAM = {
-  upper:{key:"upper",name:"Upper",sub:"Torso completo · fuerza",dow:1,tone:"steel",mins:65,hora:"17:30",ex:[
+  upper:{key:"upper",name:"Upper",sub:"Torso completo · fuerza",dow:1,tone:"steel",mins:65,hora:"10:00",ex:[
     {id:"incdb",n:"Press inclinado mancuernas 30°",s:3,r:"8–10",rir:"2→1",rest:150,cue:"Baja hasta sentir estiramiento en el pectoral. No choques las mancuernas arriba."},
     {id:"pull",n:"Dominadas pronadas o jalón ancho",s:4,r:"8–10",rir:"2→1",rest:150,prio:1,cue:"Estira arriba, lleva el pecho a la barra. Si no llegas a 8, usa asistencia o jalón."},
     {id:"ohpdb",n:"Press militar sentado mancuernas",s:3,r:"8–12",rir:"2",rest:120,cue:"Respaldo a 80–85°, no vertical. Sin arquear la lumbar."},
@@ -362,7 +362,7 @@ var PROGRAM = {
     {id:"curlz",n:"Curl con barra Z",s:2,r:"10–12",rir:"1",rest:0,ss:"A",cue:"Superserie. Codos quietos al costado, sin balancear la cadera."},
     {id:"pushd",n:"Push-down con barra recta",s:2,r:"12–15",rir:"1→0",rest:90,ss:"A",cue:"Superserie. Codos pegados al costado. Bloquea abajo 1 s."}
   ]},
-  lower:{key:"lower",name:"Lower",sub:"Pierna completa · énfasis cuádriceps",dow:2,tone:"amber",mins:60,hora:"16:30",ex:[
+  lower:{key:"lower",name:"Lower",sub:"Pierna completa · énfasis cuádriceps",dow:2,tone:"amber",mins:60,hora:"10:00",ex:[
     {id:"squat",n:"Sentadilla libre o hack squat",s:4,r:"6–10",rir:"2–3",rest:180,cue:"Hasta paralelo o algo más si el tobillo lo permite. El hack es válido y más seguro."},
     {id:"rdl",n:"Peso muerto rumano con barra",s:3,r:"8–12",rir:"2",rest:150,cue:"Cadera atrás, espalda neutra, barra pegada a la pierna. Baja hasta sentir el isquio."},
     {id:"preslo",n:"Prensa 45° pies bajos y juntos",s:3,r:"10–12",rir:"2→1",rest:120,cue:"Rango completo, rodillas hacia el pecho. No bloquees arriba."},
@@ -371,7 +371,7 @@ var PROGRAM = {
     {id:"abd",n:"Abducción de cadera en máquina",s:2,r:"15–20",rir:"1",rest:60,cue:"Glúteo medio. Mejora la línea del muslo en pose."},
     {id:"vac1",n:"Vacuum abdominal",s:3,r:"20 s",rir:"—",rest:45,cue:"De pie, exhala todo el aire y mete el ombligo hacia la columna. Anota 0 × 20."}
   ]},
-  push:{key:"push",name:"Push",sub:"Pecho · deltoides · tríceps",dow:4,tone:"steel",mins:65,hora:"16:30",ex:[
+  push:{key:"push",name:"Push",sub:"Pecho · deltoides · tríceps",dow:4,tone:"steel",mins:65,hora:"10:00",ex:[
     {id:"incbb",n:"Press inclinado con barra o Smith 30°",s:4,r:"8–10",rir:"2→1",rest:150,cue:"Variante distinta al lunes. Baja controlado al pecho alto, sin rebotar."},
     {id:"flatm",n:"Press plano en máquina",s:3,r:"10–12",rir:"1–2",rest:120,cue:"La máquina deja ir cerca del fallo con seguridad. Codos a 45–60°."},
     {id:"flypul",n:"Aperturas en polea de alta a baja",s:3,r:"12–15",rir:"1→0",rest:90,cue:"Tensión constante. Cruza un poco las manos al final para apretar el esternal."},
@@ -380,7 +380,7 @@ var PROGRAM = {
     {id:"trioh",n:"Extensión de tríceps sobre la cabeza",s:3,r:"10–15",rir:"1",rest:0,ss:"A",cue:"Superserie. Estira la cabeza larga, que es la que más responde. Codos fijos."},
     {id:"pushrope",n:"Push-down con cuerda",s:3,r:"12–15",rir:"1→0",rest:90,ss:"A",cue:"Superserie. Separa las manos al final del recorrido y aguanta 1 s."}
   ]},
-  pull:{key:"pull",name:"Pull",sub:"Espalda · deltoide posterior · bíceps",dow:5,tone:"steel",mins:60,hora:"15:30",ex:[
+  pull:{key:"pull",name:"Pull",sub:"Espalda · deltoide posterior · bíceps",dow:5,tone:"steel",mins:60,hora:"10:00",ex:[
     {id:"latpull",n:"Jalón al pecho agarre ancho",s:4,r:"10–12",rir:"2→1",rest:120,prio:1,cue:"Variante distinta al lunes. Pecho arriba, tira con los codos, no con las manos."},
     {id:"bbrow",n:"Remo con barra a 45°",s:3,r:"8–10",rir:"2",rest:150,cue:"Grosor. Espalda neutra, tira hacia la parte baja del abdomen. Sin tirón lumbar."},
     {id:"pullov",n:"Pullover en polea alta",s:3,r:"12–15",rir:"1",rest:90,cue:"Aísla el dorsal sin bíceps. Lo que más ancho construye por unidad de fatiga."},
@@ -389,7 +389,7 @@ var PROGRAM = {
     {id:"curlinc",n:"Curl inclinado con mancuernas 45°",s:3,r:"10–12",rir:"1",rest:0,ss:"B",cue:"Superserie. Brazo detrás del torso, baja del todo. Máximo estiramiento."},
     {id:"hammer",n:"Curl martillo cruzado",s:2,r:"10–12",rir:"1→0",rest:90,ss:"B",cue:"Superserie. Braquial: empuja el bíceps hacia arriba y engrosa el antebrazo."}
   ]},
-  legs:{key:"legs",name:"Legs",sub:"Énfasis femoral y glúteo · sóleo",dow:6,tone:"amber",mins:60,hora:"15:00",ex:[
+  legs:{key:"legs",name:"Legs",sub:"Énfasis femoral y glúteo · sóleo",dow:6,tone:"amber",mins:60,hora:"10:00",ex:[
     {id:"hip",n:"Hip thrust con barra",s:4,r:"8–12",rir:"2→1",rest:150,cue:"Pausa 1 s arriba con la pelvis en retroversión. Barbilla al pecho, sin hiperextender."},
     {id:"preshi",n:"Prensa 45° pies altos y anchos",s:3,r:"12–15",rir:"2→1",rest:120,cue:"Sesgo a isquio y glúteo. Rango completo."},
     {id:"curlly",n:"Curl femoral tumbado",s:3,r:"10–15",rir:"1→0",rest:90,cue:"Cadera pegada al banco. Excéntrica de 3 s."},
@@ -423,8 +423,8 @@ function setsFor(ex,blk){
   return s;
 }
 
-var DIETA = {"lun":{"nom":"Lunes","sub":"Clase 8:30–17:00 · entrenas 17:30","meta":2600,"comidas":[{"h":"6:45","n":"Desayuno","al":[{"n":"Huevos enteros","g":150,"u":"g"},{"n":"Avena","g":70,"u":"g"},{"n":"Leche descremada","g":250,"u":"ml"},{"n":"Plátano","g":120,"u":"g"}],"p":38,"c":84,"f":21,"k":672,"nota":"Antes de salir. Deja la avena remojada desde la noche y lo resuelves en cinco minutos."},{"h":"12:00","n":"Almuerzo · táper","al":[{"n":"Pechuga de pollo (cruda)","g":180,"u":"g"},{"n":"Arroz (crudo)","g":90,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":200,"u":"g"},{"n":"Aceite","g":5,"u":"ml"}],"p":51,"c":82,"f":11,"k":626,"nota":"Llévalo hecho desde el domingo. Tu comida más grande."},{"h":"16:00","n":"Pre-entreno","al":[{"n":"Pan integral","g":80,"u":"g"},{"n":"Proteína en polvo","g":30,"u":"g"},{"n":"Plátano","g":120,"u":"g"}],"p":33,"c":66,"f":5,"k":435,"nota":"En el último tramo de clase. Portátil a propósito: sin esto llegas vacío al gimnasio tras 8 horas."},{"h":"19:15","n":"Post-entreno · cena","al":[{"n":"Pechuga de pollo (cruda)","g":180,"u":"g"},{"n":"Papa (cocida)","g":350,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":250,"u":"g"},{"n":"Aceite","g":10,"u":"ml"}],"p":52,"c":85,"f":15,"k":687,"nota":"Al volver del gimnasio. Carbohidrato alto para reponer."},{"h":"22:00","n":"Antes de dormir","al":[{"n":"Yogur griego natural","g":200,"u":"g"},{"n":"Manzana","g":150,"u":"g"}],"p":18,"c":29,"f":6,"k":246,"nota":"El yogur griego aquí rinde: proteína lenta durante la noche."}],"tot":{"p":191,"c":346,"f":58,"k":2666}},"marjue":{"nom":"Martes y jueves","sub":"Clase 13:00–16:00 · entrenas 16:30","meta":2600,"comidas":[{"h":"8:00","n":"Desayuno","al":[{"n":"Huevos enteros","g":150,"u":"g"},{"n":"Avena","g":70,"u":"g"},{"n":"Leche descremada","g":250,"u":"ml"},{"n":"Plátano","g":120,"u":"g"}],"p":38,"c":84,"f":21,"k":672,"nota":"Mañana libre, con calma."},{"h":"11:30","n":"Almuerzo","al":[{"n":"Pechuga de pollo (cruda)","g":180,"u":"g"},{"n":"Arroz (crudo)","g":90,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":200,"u":"g"},{"n":"Aceite","g":5,"u":"ml"}],"p":51,"c":82,"f":11,"k":626,"nota":"En casa antes de salir a clase. No lo saltes: son 5 horas hasta el entreno."},{"h":"15:00","n":"Pre-entreno","al":[{"n":"Pan integral","g":80,"u":"g"},{"n":"Proteína en polvo","g":30,"u":"g"},{"n":"Plátano","g":120,"u":"g"}],"p":33,"c":66,"f":5,"k":435,"nota":"Durante la última hora de clase, o al salir a las 16:00. Portátil."},{"h":"18:00","n":"Post-entreno · cena","al":[{"n":"Pescado blanco (crudo)","g":200,"u":"g"},{"n":"Papa (cocida)","g":350,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":250,"u":"g"},{"n":"Aceite","g":10,"u":"ml"}],"p":49,"c":85,"f":15,"k":669,"nota":"Al terminar. Si no hay pescado, pollo o 4 huevos."},{"h":"21:00","n":"Antes de dormir","al":[{"n":"Yogur griego natural","g":200,"u":"g"},{"n":"Maní","g":15,"u":"g"}],"p":22,"c":10,"f":13,"k":249,"nota":"Yogur griego con un puñado de maní."}],"tot":{"p":192,"c":327,"f":64,"k":2651}},"viesab":{"nom":"Viernes y sábado","sub":"Entrenas 15:30 el viernes · 15:00 el sábado","meta":2600,"comidas":[{"h":"7:00","n":"Desayuno","al":[{"n":"Huevos enteros","g":150,"u":"g"},{"n":"Avena","g":70,"u":"g"},{"n":"Leche descremada","g":250,"u":"ml"},{"n":"Plátano","g":120,"u":"g"}],"p":38,"c":84,"f":21,"k":672,"nota":"Sábado puedes correrlo a las 8:00 sin problema."},{"h":"11:45","n":"Almuerzo","al":[{"n":"Pechuga de pollo (cruda)","g":180,"u":"g"},{"n":"Arroz (crudo)","g":80,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":200,"u":"g"},{"n":"Aceite","g":5,"u":"ml"}],"p":50,"c":74,"f":10,"k":592,"nota":"Viernes llévalo en táper: estás en clase hasta las 15:00. Sábado en casa."},{"h":"14:00","n":"Pre-entreno","al":[{"n":"Pan integral","g":60,"u":"g"},{"n":"Proteína en polvo","g":25,"u":"g"},{"n":"Plátano","g":120,"u":"g"}],"p":27,"c":56,"f":4,"k":366,"nota":"Hora y media antes de entrenar. El viernes cómelo en el último tramo de clase."},{"h":"17:00","n":"Post-entreno","al":[{"n":"Pechuga de pollo (cruda)","g":150,"u":"g"},{"n":"Papa (cocida)","g":300,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":200,"u":"g"},{"n":"Aceite","g":5,"u":"ml"}],"p":44,"c":72,"f":9,"k":547,"nota":"Al salir del gimnasio."},{"h":"20:30","n":"Cena","al":[{"n":"Pescado blanco (crudo)","g":180,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":250,"u":"g"},{"n":"Palta","g":50,"u":"g"},{"n":"Aceite","g":5,"u":"ml"}],"p":39,"c":20,"f":17,"k":383,"nota":"Más ligera en carbohidrato: ya repusiste en la comida anterior."}],"tot":{"p":197,"c":306,"f":61,"k":2560}},"off":{"nom":"Miércoles y domingo","sub":"Descanso · sin pesas","meta":2150,"comidas":[{"h":"7:30","n":"Desayuno","al":[{"n":"Huevos enteros","g":100,"u":"g"},{"n":"Claras","g":120,"u":"g"},{"n":"Avena","g":60,"u":"g"},{"n":"Leche descremada","g":250,"u":"ml"},{"n":"Plátano","g":100,"u":"g"}],"p":43,"c":73,"f":15,"k":603,"nota":"Menos yema, más clara: baja la grasa sin bajar la proteína."},{"h":"12:30","n":"Almuerzo","al":[{"n":"Pechuga de pollo (cruda)","g":200,"u":"g"},{"n":"Quinua (cruda)","g":70,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":250,"u":"g"},{"n":"Aceite","g":5,"u":"ml"}],"p":60,"c":60,"f":15,"k":610,"nota":"Miércoles llévalo en táper: tienes clase de 8:30 a 17:00."},{"h":"16:30","n":"Merienda","al":[{"n":"Yogur griego natural","g":200,"u":"g"},{"n":"Manzana","g":150,"u":"g"},{"n":"Maní","g":15,"u":"g"}],"p":22,"c":31,"f":14,"k":338,"nota":"Un puñado de maní, no más: es muy calórico."},{"h":"20:00","n":"Cena","al":[{"n":"Pescado blanco (crudo)","g":220,"u":"g"},{"n":"Papa (cocida)","g":250,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":250,"u":"g"},{"n":"Palta","g":50,"u":"g"}],"p":52,"c":70,"f":13,"k":598,"nota":"Día sin entreno: menos carbohidrato, misma proteína."}],"tot":{"p":177,"c":234,"f":56,"k":2149}}};
-var DIETDOW={1:"lun",2:"marjue",3:"off",4:"marjue",5:"viesab",6:"viesab",0:"off"};
+var DIETA = {"ent":{"nom":"Días de entreno","sub":"Lun · Mar · Jue · Vie · Sáb · entrenas 10:00–11:00","meta":2600,"comidas":[{"h":"7:30","n":"Desayuno · pre-entreno","al":[{"n":"Huevos enteros","g":150,"u":"g"},{"n":"Avena","g":70,"u":"g"},{"n":"Leche descremada","g":250,"u":"ml"},{"n":"Plátano","g":120,"u":"g"}],"p":38,"c":84,"f":21,"k":672,"nota":"2,5 h antes de entrenar: tiempo justo para digerir. Si te levantas tarde, come el plátano a las 9:30 y el resto después del entreno."},{"h":"11:30","n":"Post-entreno · almuerzo","al":[{"n":"Pechuga de pollo (cruda)","g":180,"u":"g"},{"n":"Arroz (crudo)","g":90,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":200,"u":"g"},{"n":"Aceite","g":5,"u":"ml"}],"p":51,"c":82,"f":11,"k":626,"nota":"Dentro de la hora siguiente al entreno. Proteína y carbohidrato para reponer: no lo atrases."},{"h":"15:30","n":"Merienda","al":[{"n":"Pan integral","g":80,"u":"g"},{"n":"Proteína en polvo","g":30,"u":"g"},{"n":"Plátano","g":120,"u":"g"}],"p":33,"c":66,"f":5,"k":435,"nota":"Portátil. Si tienes clase o trabajo, va en la mochila."},{"h":"19:30","n":"Cena","al":[{"n":"Pescado blanco (crudo)","g":200,"u":"g"},{"n":"Papa (cocida)","g":350,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":250,"u":"g"},{"n":"Aceite","g":10,"u":"ml"}],"p":49,"c":85,"f":15,"k":669,"nota":"Carbohidrato de la noche: sigue reponiendo para la sesión de mañana. Si no hay pescado, pollo o 4 huevos."},{"h":"22:00","n":"Antes de dormir","al":[{"n":"Yogur griego natural","g":200,"u":"g"},{"n":"Manzana","g":150,"u":"g"}],"p":18,"c":29,"f":6,"k":246,"nota":"El yogur griego aquí rinde: proteína lenta durante la noche."}],"tot":{"p":189,"c":346,"f":58,"k":2648}},"off":{"nom":"Miércoles y domingo","sub":"Descanso · sin pesas","meta":2150,"comidas":[{"h":"7:30","n":"Desayuno","al":[{"n":"Huevos enteros","g":100,"u":"g"},{"n":"Claras","g":120,"u":"g"},{"n":"Avena","g":60,"u":"g"},{"n":"Leche descremada","g":250,"u":"ml"},{"n":"Plátano","g":100,"u":"g"}],"p":43,"c":73,"f":15,"k":603,"nota":"Menos yema, más clara: baja la grasa sin bajar la proteína."},{"h":"12:30","n":"Almuerzo","al":[{"n":"Pechuga de pollo (cruda)","g":200,"u":"g"},{"n":"Quinua (cruda)","g":70,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":250,"u":"g"},{"n":"Aceite","g":5,"u":"ml"}],"p":60,"c":60,"f":15,"k":610,"nota":"Si sales, llévalo en táper."},{"h":"16:30","n":"Merienda","al":[{"n":"Yogur griego natural","g":200,"u":"g"},{"n":"Manzana","g":150,"u":"g"},{"n":"Maní","g":15,"u":"g"}],"p":22,"c":31,"f":14,"k":338,"nota":"Un puñado de maní, no más: es muy calórico."},{"h":"20:00","n":"Cena","al":[{"n":"Pescado blanco (crudo)","g":220,"u":"g"},{"n":"Papa (cocida)","g":250,"u":"g"},{"n":"Verduras (tomate, lechuga, zanahoria)","g":250,"u":"g"},{"n":"Palta","g":50,"u":"g"}],"p":52,"c":70,"f":13,"k":598,"nota":"Día sin entreno: menos carbohidrato, misma proteína."}],"tot":{"p":177,"c":234,"f":56,"k":2149}}};
+var DIETDOW={1:"ent",2:"ent",3:"off",4:"ent",5:"ent",6:"ent",0:"off"};
 var EQUIV=[
  {g:"Proteína · sustituye 180 g de pollo crudo (41 g prot, 206 kcal)",
   i:[["Pescado blanco crudo","215 g","mismas kcal, misma proteína"],
@@ -453,15 +453,15 @@ var EQUIV=[
      ["Fruta entera","150 g","solo si no hay verdura: menos fibra, más azúcar"]]}
 ];
 var COMPRAS=[
- {g:"Proteína",i:["Pechuga de pollo — 1,8 kg","Pescado blanco — 1,2 kg","Huevos — 2 docenas","Yogur griego natural — 1 kg","Proteína en polvo — 5 scoops","Atún en lata — 2 latas de reserva"]},
- {g:"Carbohidratos",i:["Papa — 2,2 kg","Avena — 500 g","Arroz — 450 g","Quinua — 150 g","Pan integral — 1 bolsa","Plátanos — 12 unidades"]},
- {g:"Grasas",i:["Palta — 2 unidades","Maní — 1 bolsa pequeña","Aceite — el que ya tienes"]},
- {g:"Verdura, fruta y lácteo",i:["Tomate, lechuga, zanahoria — 3,7 kg en total","Manzanas — 3 unidades","Leche descremada — 2 litros"]}
+ {g:"Proteína",i:["Pechuga de pollo — 1,3 kg","Pescado blanco — 1,5 kg","Huevos — 2 docenas","Yogur griego natural — 1,4 kg","Proteína en polvo — 5 scoops","Atún en lata — 2 latas de reserva"]},
+ {g:"Carbohidratos",i:["Papa — 2,3 kg","Avena — 500 g","Arroz — 450 g","Quinua — 150 g","Pan integral — 1 bolsa","Plátanos — 12 unidades"]},
+ {g:"Grasas",i:["Palta — 1 unidad","Maní — 1 bolsa pequeña","Aceite — el que ya tienes"]},
+ {g:"Verdura, fruta y lácteo",i:["Tomate, lechuga, zanahoria — 3,3 kg en total","Manzanas — 7 unidades","Leche descremada — 2 litros"]}
 ];
 var PREP=[
- "Domingo por la mañana: cocina 1,8 kg de pollo y una olla grande de arroz. Te cubre los almuerzos de lunes a jueves.",
- "Tápers de lunes, miércoles y viernes la noche anterior: son tus tres días de clase larga.",
- "El pre-entreno (pan, scoop y plátano) va en la mochila los cinco días. Es la comida que más se olvida y la que más se nota.",
+ "Domingo por la mañana: cocina 1,3 kg de pollo y una olla grande de arroz. Te cubre los cinco almuerzos post-entreno.",
+ "Deja el desayuno listo la noche anterior: entrenas a las 10 y no hay margen para cocinar con calma.",
+ "El almuerzo post-entreno es la comida que no se mueve: si sales del gimnasio, que esté hecho y esperándote.",
  "Papas: cocina 2 kg el domingo. Aguantan 4 días en refrigerador.",
  "Avena remojada en leche desde la noche: se come fría y te ahorra diez minutos cada mañana.",
  "Si un día se rompe el plan, vuelve en la siguiente comida, no al día siguiente."
@@ -866,10 +866,10 @@ function lineChart(pts,unit,color){
 
 /* ============ RENDER: DIETA ============ */
 function viewDieta(){
-  var k=S.diet||DIETDOW[new Date().getDay()];
+  var k=DIETA[S.diet]?S.diet:DIETDOW[new Date().getDay()];
   var P=DIETA[k];
   var h='<div class="chips">';
-  [["lun","Lunes"],["marjue","Mar · Jue"],["viesab","Vie · Sáb"],["off","Descanso"]].forEach(function(t){
+  [["ent","Entreno"],["off","Descanso"]].forEach(function(t){
     h+='<button class="chip" aria-pressed="'+(k===t[0])+'" data-act="diet" data-k="'+t[0]+'">'+t[1]+'</button>';
   });
   h+='</div>';
@@ -993,7 +993,7 @@ function viewPlan(){
      '</table></div>';
 
   h+='<div class="lbl" style="margin:18px 0 7px">Cardio</div><div class="card">'+
-     '<p class="muted" style="margin:0">4 caminatas de 30–40 min a FC 110–130 (5–6 km/h, 3–5 % de inclinación) + 8.000–10.000 pasos diarios. Nunca antes de Lower. Si el peso se estanca, <b>añade cardio antes de recortar comida</b>.</p></div>';
+     '<p class="muted" style="margin:0">4 caminatas de 30–40 min a FC 110–130 (5–6 km/h, 3–5 % de inclinación) + 8.000–10.000 pasos diarios. Nunca antes de Lower. Con pesas a las 10, camina en la tarde o al día siguiente temprano, separado de la sesión. Si el peso se estanca, <b>añade cardio antes de recortar comida</b>.</p></div>';
 
   h+='<div class="lbl" style="margin:18px 0 7px">Las 5 sesiones</div>';
   ORDER.forEach(function(k){

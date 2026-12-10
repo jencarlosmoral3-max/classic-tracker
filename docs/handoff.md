@@ -8,6 +8,15 @@ Documento vivo. Se actualiza al cerrar cada cambio.
 
 ## Registro de cambios
 
+### 2026-12-10 — Fix: "Terminar sesión" no cerraba la sesión
+**Síntoma:** tras pulsar "Terminar sesión", el inicio seguía mostrando "Continuar sesión".
+**Causa raíz:** no existía estado "terminada". El botón usaba la misma acción `close` que la ✕ (solo `S.active=null`) y el inicio muestra "Continuar" con ≥1 serie anotada.
+**Cambio:** campo `fin` en el registro de sesión. Acción nueva `finish` (botón "Terminar sesión") que pone `fin`, guarda y cierra. `openSession` conserva `fin` al reabrir. Inicio con `fin`: "Sesión terminada · N de M series", botón "Revisar sesión" y vuelve "Entrenar otra sesión". La ✕ sigue siendo pausa. `sw.js` → `cpt-v20`.
+**Decisión:** reabrir una sesión terminada para editarla no le quita `fin`. Sesiones viejas sin `fin` se comportan como antes.
+**Verificado:** `node --check`; Playwright en local (empezar, anotar, ✕ = "Continuar", terminar = "Revisar sesión", recarga y edición conservan `fin` en `localStorage`); `/codex-debug verify-fix`: `fixes_root_cause`; `/ponytail-review` sin hallazgos.
+**No verificado:** en el teléfono tras el deploy.
+**Revertir:** `git revert` del commit.
+
 ### 2026-12-10 — Dieta y horario para entrenar a las 10:00 (semana 8)
 **Por qué:** el CTO pasa a entrenar entre 10:00 y 11:00 todos los días de pesas. Las 4 plantillas de dieta estaban armadas alrededor de horarios de clase con entreno por la tarde (15:00–17:30).
 
